@@ -184,3 +184,7 @@ OpenBusinessERP is provided **"AS IS", without warranty of any kind**, express o
 ---
 
 <p align="center"><b>Found OpenBusinessERP useful?</b> <a href="https://github.com/datadrivenconstruction/OpenBusinessERP">⭐ Star it on GitHub</a> so more companies can find it. Thank you!</p>
+
+---
+
+**Company:** OpenBusinessERP is maintained and published by **DataDrivenConstruction UG (haftungsbeschränkt)**, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany, Amtsgericht Mannheim, HRB 761078. Managing director: Artem Boiko. Commercial licences and contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
