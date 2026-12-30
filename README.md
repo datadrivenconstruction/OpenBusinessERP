@@ -187,4 +187,4 @@ OpenBusinessERP is provided **"AS IS", without warranty of any kind**, express o
 
 ---
 
-**Company:** OpenBusinessERP is maintained and published by **DataDrivenConstruction UG (haftungsbeschränkt)**, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany, Amtsgericht Mannheim, HRB 761078. Managing director: Artem Boiko. Commercial licences and contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
+**Company:** OpenBusinessERP is maintained and published by **DataDrivenConstruction UG (haftungsbeschränkt)**, Kraichgaustraße 3, 76676 Graben-Neudorf, Germany, Amtsgericht Mannheim, HRB 761078. Commercial licences and contact: [info@datadrivenconstruction.io](mailto:info@datadrivenconstruction.io).
